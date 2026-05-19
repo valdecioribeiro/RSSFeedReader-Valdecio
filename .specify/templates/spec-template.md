@@ -98,6 +98,17 @@
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
+### Non-Functional Requirements *(mandatory)*
+
+- **NFR-SEC-001**: The feature MUST define input validation and trust boundaries
+  for all external inputs (UI forms, API payloads, external services).
+- **NFR-MTN-001**: The feature MUST describe module boundaries and identify how
+  maintainability is preserved (readability, separation of concerns, docs).
+- **NFR-QLT-001**: The feature MUST define quality gates (build, lint/format,
+  and test checks) required before merge.
+- **NFR-TST-001**: The feature MUST define minimum automated test coverage for
+  changed behavior and regression-sensitive flows.
+
 ### Key Entities *(include if feature involves data)*
 
 - **[Entity 1]**: [What it represents, key attributes without implementation]

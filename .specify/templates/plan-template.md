@@ -40,7 +40,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- Security by Default: Identify input boundaries, validation strategy, and secret handling.
+- Maintainability by Design: Define module boundaries, naming approach, and documentation touchpoints.
+- Verifiable Code Quality: List build/lint/format gates and static checks required for this feature.
+- Testability and Regression Safety: Define required test levels and regression scenarios.
+- Observable and Traceable Operations: Define logging/error-handling expectations and traceability links.
 
 ## Project Structure
 
